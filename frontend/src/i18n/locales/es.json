@@ -389,7 +389,9 @@
     "noRecent": "Aún no hay cambios en este periodo. El histórico de precios de catálogo empezó el {{date}} y se completa cada día.",
     "before": "Antes",
     "changedAt": "Fecha",
-    "variableWeight": "Peso variable, precio por kg"
+    "variableWeight": "Peso variable, precio por kg",
+    "searchPlaceholder": "Buscar producto o categoría",
+    "noMatches": "Ningún producto coincide con la búsqueda."
   },
   "filters": {
     "period": "Periodo",

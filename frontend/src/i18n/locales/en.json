@@ -389,7 +389,9 @@
     "noRecent": "No changes in this period yet. Catalogue price history started on {{date}} and grows every day.",
     "before": "Before",
     "changedAt": "Date",
-    "variableWeight": "Variable weight, price per kg"
+    "variableWeight": "Variable weight, price per kg",
+    "searchPlaceholder": "Search product or category",
+    "noMatches": "No products match your search."
   },
   "filters": {
     "period": "Period",
